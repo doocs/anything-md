@@ -16,18 +16,17 @@
     "check:ci": "biome check ."
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.7",
+    "@biomejs/biome": "2.6.12",
     "@cloudflare/vitest-pool-workers": "^0.23.0",
-    "@types/node": "^26.6.6",
-    "typescript": "^7.0.2",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
     "vitest": "^4.1.12",
-    "wrangler": "4.162.0"
+    "wrangler": "4.177.0"
   },
   "allowScripts": {
     "esbuild@0.28.1": true,
     "esbuild@0.28.2": true,
     "workerd@1.20260815.1": true,
-    "workerd@1.20261012.1": true,
-    "workerd@1.20261113.1": true
+    "workerd@1.20261217.1": true
   }
 }
